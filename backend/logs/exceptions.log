@@ -1,0 +1,654 @@
+2026-04-02 11:26:10 [error]: Error: supabaseUrl is required.
+    at validateSupabaseUrl (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/@supabase/supabase-js/src/lib/helpers.ts:86:11)
+    at new SupabaseClient (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/@supabase/supabase-js/src/SupabaseClient.ts:284:21)
+    at createClient (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/@supabase/supabase-js/src/index.ts:60:10)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/config/database.ts:5:37)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6810177728827105.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6810177728827105.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6810177728827105.js:71:20)
+2026-04-02 14:42:06 [error]: ReferenceError: changePassword is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/controllers/authController.ts:268:3)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-7192264663382282.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-7192264663382282.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-7192264663382282.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-02 14:42:06 [error]: ReferenceError: changePassword is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/controllers/authController.ts:268:3)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6243879230403736.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6243879230403736.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6243879230403736.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-02 14:42:06 [error]: ReferenceError: changePassword is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/controllers/authController.ts:268:3)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-46368938156237394.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-46368938156237394.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-46368938156237394.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-02 14:42:15 [error]: Error: Route.put() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as put] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as put] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/authRoutes.ts:71:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-46368938156237394.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-46368938156237394.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-46368938156237394.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 14:42:15 [error]: Error: Route.put() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as put] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as put] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/authRoutes.ts:71:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6243879230403736.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6243879230403736.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6243879230403736.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 14:42:15 [error]: Error: Route.put() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as put] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as put] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/authRoutes.ts:71:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-7192264663382282.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-7192264663382282.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-7192264663382282.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 14:47:27 [error]: Error: Route.put() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as put] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as put] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/authRoutes.ts:71:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-18945200991891242.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-18945200991891242.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-18945200991891242.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 16:53:06 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6794254041784.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6794254041784.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6794254041784.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 16:53:06 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 16:54:17 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 16:54:20 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 16:54:22 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 16:54:25 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 16:54:27 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 16:54:35 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-05995607746606424.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-02 17:17:33 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-4966727223982489.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-4966727223982489.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-4966727223982489.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-03 09:16:42 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-03 09:38:29 [error]: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/route.js:216:15)
+    at router.proto.<computed> [as get] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/recommendationRoutes.ts:9:8)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-17899311305695875.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-17899311305695875.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-17899311305695875.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+2026-04-03 11:28:59 [error]: ReferenceError: streamAudio is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/audioRoutes.ts:34:53)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 11:28:59 [error]: ReferenceError: streamAudio is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/audioRoutes.ts:34:53)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 11:29:05 [error]: ReferenceError: streamAudio is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/audioRoutes.ts:34:53)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 11:29:05 [error]: ReferenceError: streamAudio is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/audioRoutes.ts:34:53)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 11:29:15 [error]: ReferenceError: streamAudio is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/audioRoutes.ts:34:53)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 11:29:15 [error]: ReferenceError: streamAudio is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/audioRoutes.ts:34:53)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 11:29:33 [error]: ReferenceError: streamAudio is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/audioRoutes.ts:34:53)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-08726008763755222.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 11:29:33 [error]: ReferenceError: streamAudio is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/routes/audioRoutes.ts:34:53)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-5026724140592048.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 13:15:41 [error]: Error: ⨯ Unable to compile TypeScript:
+src/controllers/authController.ts(312,1): error TS1128: Declaration or statement expected.
+src/controllers/authController.ts(312,2): error TS1128: Declaration or statement expected.
+
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/controllers/authController.ts:1:7)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6951133542697419.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6951133542697419.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-6951133542697419.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 13:15:41 [error]: Error: ⨯ Unable to compile TypeScript:
+src/controllers/authController.ts(312,1): error TS1128: Declaration or statement expected.
+src/controllers/authController.ts(312,2): error TS1128: Declaration or statement expected.
+
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/controllers/authController.ts:1:7)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-9324544636815556.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-9324544636815556.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-9324544636815556.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-03 13:31:08 [error]: Error: ⨯ Unable to compile TypeScript:
+src/controllers/authController.ts(206,3): error TS1128: Declaration or statement expected.
+src/controllers/authController.ts(206,5): error TS1005: 'try' expected.
+src/controllers/authController.ts(213,1): error TS1128: Declaration or statement expected.
+src/controllers/authController.ts(213,2): error TS1128: Declaration or statement expected.
+
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/controllers/authController.ts:1:7)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-889596350657573.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-889596350657573.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-889596350657573.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-04 13:14:15 [error]: Error: ⨯ Unable to compile TypeScript:
+src/services/audioService.ts(71,15): error TS1005: ',' expected.
+src/services/audioService.ts(71,23): error TS1005: ';' expected.
+src/services/audioService.ts(76,3): error TS1128: Declaration or statement expected.
+src/services/audioService.ts(79,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(79,29): error TS1005: ',' expected.
+src/services/audioService.ts(79,45): error TS1005: ',' expected.
+src/services/audioService.ts(79,64): error TS1005: ',' expected.
+src/services/audioService.ts(79,81): error TS1005: ';' expected.
+src/services/audioService.ts(81,11): error TS1005: ':' expected.
+src/services/audioService.ts(85,16): error TS1005: ',' expected.
+src/services/audioService.ts(87,21): error TS1005: ',' expected.
+src/services/audioService.ts(87,31): error TS1005: ';' expected.
+src/services/audioService.ts(115,3): error TS1128: Declaration or statement expected.
+src/services/audioService.ts(118,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(118,28): error TS1005: ',' expected.
+src/services/audioService.ts(118,44): error TS1005: ',' expected.
+src/services/audioService.ts(118,61): error TS1005: ',' expected.
+src/services/audioService.ts(118,78): error TS1005: ';' expected.
+src/services/audioService.ts(120,11): error TS1005: ':' expected.
+src/services/audioService.ts(124,16): error TS1005: ',' expected.
+src/services/audioService.ts(126,20): error TS1005: ',' expected.
+src/services/audioService.ts(126,29): error TS1005: ';' expected.
+src/services/audioService.ts(155,3): error TS1128: Declaration or statement expected.
+src/services/audioService.ts(158,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(158,28): error TS1005: ',' expected.
+src/services/audioService.ts(158,44): error TS1005: ',' expected.
+src/services/audioService.ts(158,53): error TS1005: ';' expected.
+src/services/audioService.ts(158,67): error TS1109: Expression expected.
+src/services/audioService.ts(159,11): error TS1005: ':' expected.
+src/services/audioService.ts(163,16): error TS1005: ',' expected.
+src/services/audioService.ts(165,20): error TS1005: ',' expected.
+src/services/audioService.ts(165,29): error TS1005: ';' expected.
+src/services/audioService.ts(185,3): error TS1128: Declaration or statement expected.
+src/services/audioService.ts(188,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(188,26): error TS1005: ',' expected.
+src/services/audioService.ts(188,45): error TS1005: ',' expected.
+src/services/audioService.ts(188,68): error TS1109: Expression expected.
+src/services/audioService.ts(189,23): error TS1005: ',' expected.
+src/services/audioService.ts(190,19): error TS1005: ',' expected.
+src/services/audioService.ts(191,25): error TS1005: ',' expected.
+src/services/audioService.ts(192,26): error TS1005: ',' expected.
+src/services/audioService.ts(193,26): error TS1005: ',' expected.
+src/services/audioService.ts(194,20): error TS1005: ',' expected.
+src/services/audioService.ts(195,5): error TS1005: ';' expected.
+src/services/audioService.ts(195,37): error TS1011: An element access expression should take an argument.
+src/services/audioService.ts(195,38): error TS1005: ',' expected.
+src/services/audioService.ts(196,9): error TS1005: ',' expected.
+src/services/audioService.ts(198,39): error TS1005: ',' expected.
+src/services/audioService.ts(200,16): error TS1005: ',' expected.
+src/services/audioService.ts(203,5): error TS1005: ',' expected.
+src/services/audioService.ts(203,16): error TS1005: ',' expected.
+src/services/audioService.ts(206,5): error TS1005: ',' expected.
+src/services/audioService.ts(206,16): error TS1005: ',' expected.
+src/services/audioService.ts(206,29): error TS1005: ',' expected.
+src/services/audioService.ts(206,42): error TS1005: ';' expected.
+src/services/audioService.ts(235,3): error TS1128: Declaration or statement expected.
+src/services/audioService.ts(238,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(238,31): error TS1005: ',' expected.
+src/services/audioService.ts(238,45): error TS1005: ';' expected.
+src/services/audioService.ts(238,68): error TS1011: An element access expression should take an argument.
+src/services/audioService.ts(239,11): error TS1005: ':' expected.
+src/services/audioService.ts(244,20): error TS1005: ',' expected.
+src/services/audioService.ts(251,5): error TS1005: ',' expected.
+src/services/audioService.ts(251,12): error TS1005: ':' expected.
+src/services/audioService.ts(251,22): error TS1005: ',' expected.
+src/services/audioService.ts(255,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(255,29): error TS1005: ',' expected.
+src/services/audioService.ts(255,43): error TS1005: ';' expected.
+src/services/audioService.ts(255,66): error TS1011: An element access expression should take an argument.
+src/services/audioService.ts(256,11): error TS1005: ':' expected.
+src/services/audioService.ts(260,20): error TS1005: ',' expected.
+src/services/audioService.ts(267,5): error TS1005: ',' expected.
+src/services/audioService.ts(267,12): error TS1005: ':' expected.
+src/services/audioService.ts(267,22): error TS1005: ',' expected.
+src/services/audioService.ts(271,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(271,31): error TS1005: ',' expected.
+src/services/audioService.ts(271,45): error TS1005: ';' expected.
+src/services/audioService.ts(271,68): error TS1011: An element access expression should take an argument.
+src/services/audioService.ts(272,11): error TS1005: ':' expected.
+src/services/audioService.ts(276,20): error TS1005: ',' expected.
+src/services/audioService.ts(283,5): error TS1005: ',' expected.
+src/services/audioService.ts(283,12): error TS1005: ':' expected.
+src/services/audioService.ts(283,22): error TS1005: ',' expected.
+src/services/audioService.ts(287,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(287,40): error TS1005: ',' expected.
+src/services/audioService.ts(287,54): error TS1005: ',' expected.
+src/services/audioService.ts(287,73): error TS1005: ',' expected.
+src/services/audioService.ts(287,87): error TS1005: ';' expected.
+src/services/audioService.ts(287,119): error TS1011: An element access expression should take an argument.
+src/services/audioService.ts(287,120): error TS1005: ',' expected.
+src/services/audioService.ts(288,11): error TS1005: ':' expected.
+src/services/audioService.ts(293,51): error TS1005: ',' expected.
+src/services/audioService.ts(300,5): error TS1005: ',' expected.
+src/services/audioService.ts(300,12): error TS1005: ':' expected.
+src/services/audioService.ts(303,6): error TS1005: ',' expected.
+src/services/audioService.ts(307,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(307,29): error TS1005: ',' expected.
+src/services/audioService.ts(307,50): error TS1005: ',' expected.
+src/services/audioService.ts(307,59): error TS1005: ';' expected.
+src/services/audioService.ts(308,11): error TS1005: ':' expected.
+src/services/audioService.ts(318,16): error TS1005: ',' expected.
+src/services/audioService.ts(325,5): error TS1005: ',' expected.
+src/services/audioService.ts(325,12): error TS1005: ':' expected.
+src/services/audioService.ts(325,16): error TS1005: ',' expected.
+src/services/audioService.ts(329,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(329,28): error TS1005: ',' expected.
+src/services/audioService.ts(329,49): error TS1005: ',' expected.
+src/services/audioService.ts(329,58): error TS1005: ';' expected.
+src/services/audioService.ts(329,72): error TS1109: Expression expected.
+src/services/audioService.ts(330,11): error TS1005: ':' expected.
+src/services/audioService.ts(337,25): error TS1005: ',' expected.
+src/services/audioService.ts(346,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(346,35): error TS1005: ',' expected.
+src/services/audioService.ts(346,44): error TS1005: ';' expected.
+src/services/audioService.ts(346,58): error TS1109: Expression expected.
+src/services/audioService.ts(347,11): error TS1005: ':' expected.
+src/services/audioService.ts(349,7): error TS1005: ',' expected.
+src/services/audioService.ts(357,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(357,26): error TS1005: ',' expected.
+src/services/audioService.ts(357,41): error TS1005: ',' expected.
+src/services/audioService.ts(357,55): error TS1005: ';' expected.
+src/services/audioService.ts(357,78): error TS1011: An element access expression should take an argument.
+src/services/audioService.ts(358,11): error TS1005: ':' expected.
+src/services/audioService.ts(363,20): error TS1005: ',' expected.
+src/services/audioService.ts(370,5): error TS1005: ',' expected.
+src/services/audioService.ts(370,12): error TS1005: ':' expected.
+src/services/audioService.ts(370,22): error TS1005: ',' expected.
+src/services/audioService.ts(374,3): error TS1434: Unexpected keyword or identifier.
+src/services/audioService.ts(374,34): error TS1005: ',' expected.
+src/services/audioService.ts(374,48): error TS1005: ',' expected.
+src/services/audioService.ts(374,67): error TS1005: ',' expected.
+src/services/audioService.ts(374,81): error TS1005: ';' expected.
+src/services/audioService.ts(374,113): error TS1011: An element access expression should take an argument.
+src/services/audioService.ts(374,114): error TS1005: ',' expected.
+src/services/audioService.ts(375,11): error TS1005: ':' expected.
+src/services/audioService.ts(380,51): error TS1005: ',' expected.
+src/services/audioService.ts(387,5): error TS1005: ',' expected.
+src/services/audioService.ts(387,12): error TS1005: ':' expected.
+src/services/audioService.ts(390,6): error TS1005: ',' expected.
+src/services/audioService.ts(392,1): error TS1128: Declaration or statement expected.
+
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/services/audioService.ts:1:7)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-9846780066528489.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-9846780066528489.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-9846780066528489.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-04 15:46:41 [error]: ReferenceError: compression is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/server.ts:46:5)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-45591914589516025.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-45591914589516025.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-45591914589516025.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-04 19:04:25 [error]: Error: ⨯ Unable to compile TypeScript:
+src/services/streamingService.ts(119,3): error TS1434: Unexpected keyword or identifier.
+src/services/streamingService.ts(120,11): error TS1005: ',' expected.
+src/services/streamingService.ts(121,12): error TS1005: ',' expected.
+src/services/streamingService.ts(122,20): error TS1005: ',' expected.
+src/services/streamingService.ts(123,19): error TS1109: Expression expected.
+src/services/streamingService.ts(124,4): error TS1005: ';' expected.
+src/services/streamingService.ts(125,11): error TS1005: ':' expected.
+src/services/streamingService.ts(125,91): error TS1005: ',' expected.
+src/services/streamingService.ts(128,11): error TS1005: ':' expected.
+src/services/streamingService.ts(133,16): error TS1005: ',' expected.
+src/services/streamingService.ts(135,9): error TS1005: ',' expected.
+src/services/streamingService.ts(135,13): error TS1005: ',' expected.
+src/services/streamingService.ts(136,9): error TS1005: ',' expected.
+src/services/streamingService.ts(136,14): error TS1005: ',' expected.
+src/services/streamingService.ts(155,7): error TS1005: ',' expected.
+src/services/streamingService.ts(155,12): error TS1005: ':' expected.
+src/services/streamingService.ts(157,13): error TS1005: ':' expected.
+src/services/streamingService.ts(167,18): error TS1005: ',' expected.
+src/services/streamingService.ts(169,25): error TS1005: ',' expected.
+src/services/streamingService.ts(170,27): error TS1005: ',' expected.
+src/services/streamingService.ts(173,5): error TS1005: ',' expected.
+src/services/streamingService.ts(178,5): error TS1005: ',' expected.
+src/services/streamingService.ts(178,12): error TS1005: ':' expected.
+src/services/streamingService.ts(178,16): error TS1005: ',' expected.
+src/services/streamingService.ts(182,3): error TS1434: Unexpected keyword or identifier.
+src/services/streamingService.ts(182,36): error TS1005: ',' expected.
+src/services/streamingService.ts(182,51): error TS1005: ',' expected.
+src/services/streamingService.ts(182,65): error TS1005: ';' expected.
+src/services/streamingService.ts(182,94): error TS1011: An element access expression should take an argument.
+src/services/streamingService.ts(183,9): error TS1005: ':' expected.
+src/services/streamingService.ts(184,13): error TS1005: ':' expected.
+src/services/streamingService.ts(191,22): error TS1005: ',' expected.
+src/services/streamingService.ts(198,7): error TS1005: ',' expected.
+src/services/streamingService.ts(198,14): error TS1005: ':' expected.
+src/services/streamingService.ts(198,24): error TS1005: ',' expected.
+src/services/streamingService.ts(199,7): error TS1005: ',' expected.
+src/services/streamingService.ts(206,3): error TS1434: Unexpected keyword or identifier.
+src/services/streamingService.ts(206,35): error TS1005: ',' expected.
+src/services/streamingService.ts(206,50): error TS1005: ',' expected.
+src/services/streamingService.ts(206,64): error TS1005: ';' expected.
+src/services/streamingService.ts(206,92): error TS1011: An element access expression should take an argument.
+src/services/streamingService.ts(207,11): error TS1005: ':' expected.
+src/services/streamingService.ts(214,20): error TS1005: ',' expected.
+src/services/streamingService.ts(221,5): error TS1005: ',' expected.
+src/services/streamingService.ts(221,12): error TS1005: ':' expected.
+src/services/streamingService.ts(221,22): error TS1005: ',' expected.
+src/services/streamingService.ts(225,3): error TS1434: Unexpected keyword or identifier.
+src/services/streamingService.ts(225,32): error TS1005: ',' expected.
+src/services/streamingService.ts(225,46): error TS1005: ',' expected.
+src/services/streamingService.ts(225,65): error TS1005: ',' expected.
+src/services/streamingService.ts(225,79): error TS1005: ';' expected.
+src/services/streamingService.ts(225,119): error TS1011: An element access expression should take an argument.
+src/services/streamingService.ts(225,120): error TS1005: ',' expected.
+src/services/streamingService.ts(226,11): error TS1005: ':' expected.
+src/services/streamingService.ts(231,51): error TS1005: ',' expected.
+src/services/streamingService.ts(238,5): error TS1005: ',' expected.
+src/services/streamingService.ts(238,12): error TS1005: ':' expected.
+src/services/streamingService.ts(241,6): error TS1005: ',' expected.
+src/services/streamingService.ts(245,3): error TS1434: Unexpected keyword or identifier.
+src/services/streamingService.ts(245,31): error TS1005: ',' expected.
+src/services/streamingService.ts(245,45): error TS1005: ',' expected.
+src/services/streamingService.ts(245,64): error TS1005: ',' expected.
+src/services/streamingService.ts(245,78): error TS1005: ';' expected.
+src/services/streamingService.ts(245,117): error TS1011: An element access expression should take an argument.
+src/services/streamingService.ts(245,118): error TS1005: ',' expected.
+src/services/streamingService.ts(246,11): error TS1005: ':' expected.
+src/services/streamingService.ts(251,51): error TS1005: ',' expected.
+src/services/streamingService.ts(258,5): error TS1005: ',' expected.
+src/services/streamingService.ts(258,12): error TS1005: ':' expected.
+src/services/streamingService.ts(261,6): error TS1005: ',' expected.
+src/services/streamingService.ts(265,3): error TS1434: Unexpected keyword or identifier.
+src/services/streamingService.ts(265,37): error TS1005: ',' expected.
+src/services/streamingService.ts(265,58): error TS1005: ',' expected.
+src/services/streamingService.ts(265,89): error TS1109: Expression expected.
+src/services/streamingService.ts(265,107): error TS1109: Expression expected.
+src/services/streamingService.ts(265,116): error TS1005: ';' expected.
+src/services/streamingService.ts(266,26): error TS1005: ',' expected.
+src/services/streamingService.ts(267,27): error TS1005: ',' expected.
+src/services/streamingService.ts(268,29): error TS1005: ',' expected.
+src/services/streamingService.ts(269,32): error TS1005: ',' expected.
+src/services/streamingService.ts(271,9): error TS1005: ',' expected.
+src/services/streamingService.ts(275,39): error TS1005: ',' expected.
+src/services/streamingService.ts(280,5): error TS1005: ',' expected.
+src/services/streamingService.ts(284,5): error TS1005: ',' expected.
+src/services/streamingService.ts(284,11): error TS1005: ':' expected.
+src/services/streamingService.ts(284,47): error TS1005: ',' expected.
+src/services/streamingService.ts(291,5): error TS1005: ',' expected.
+src/services/streamingService.ts(291,11): error TS1005: ':' expected.
+src/services/streamingService.ts(291,31): error TS1005: ',' expected.
+src/services/streamingService.ts(292,11): error TS1005: ':' expected.
+src/services/streamingService.ts(292,98): error TS1005: ',' expected.
+src/services/streamingService.ts(293,11): error TS1005: ':' expected.
+src/services/streamingService.ts(293,70): error TS1005: ',' expected.
+src/services/streamingService.ts(294,11): error TS1005: ':' expected.
+src/services/streamingService.ts(296,10): error TS1005: ',' expected.
+src/services/streamingService.ts(298,12): error TS1005: ':' expected.
+src/services/streamingService.ts(303,6): error TS1005: ',' expected.
+src/services/streamingService.ts(307,3): error TS1434: Unexpected keyword or identifier.
+src/services/streamingService.ts(307,37): error TS1005: ',' expected.
+src/services/streamingService.ts(307,46): error TS1005: ';' expected.
+src/services/streamingService.ts(308,33): error TS1005: ',' expected.
+src/services/streamingService.ts(309,32): error TS1005: ',' expected.
+src/services/streamingService.ts(310,33): error TS1005: ',' expected.
+src/services/streamingService.ts(311,32): error TS1005: ',' expected.
+src/services/streamingService.ts(313,11): error TS1005: ':' expected.
+src/services/streamingService.ts(316,29): error TS1005: ',' expected.
+src/services/streamingService.ts(318,11): error TS1005: ':' expected.
+src/services/streamingService.ts(321,29): error TS1005: ',' expected.
+src/services/streamingService.ts(323,11): error TS1005: ':' expected.
+src/services/streamingService.ts(326,6): error TS1005: ',' expected.
+src/services/streamingService.ts(328,11): error TS1005: ':' expected.
+src/services/streamingService.ts(331,6): error TS1005: ',' expected.
+src/services/streamingService.ts(333,12): error TS1005: ':' expected.
+src/services/streamingService.ts(338,6): error TS1005: ',' expected.
+src/services/streamingService.ts(342,3): error TS1434: Unexpected keyword or identifier.
+src/services/streamingService.ts(342,34): error TS1005: ',' expected.
+src/services/streamingService.ts(342,43): error TS1005: ';' expected.
+src/services/streamingService.ts(342,57): error TS1109: Expression expected.
+src/services/streamingService.ts(343,11): error TS1005: ':' expected.
+src/services/streamingService.ts(346,29): error TS1005: ',' expected.
+src/services/streamingService.ts(355,3): error TS1434: Unexpected keyword or identifier.
+src/services/streamingService.ts(355,33): error TS1005: ',' expected.
+src/services/streamingService.ts(355,42): error TS1005: ';' expected.
+src/services/streamingService.ts(355,56): error TS1109: Expression expected.
+src/services/streamingService.ts(356,11): error TS1005: ':' expected.
+src/services/streamingService.ts(359,29): error TS1005: ',' expected.
+src/services/streamingService.ts(366,1): error TS1128: Declaration or statement expected.
+
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/services/streamingService.ts:1:7)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-20624933064409623.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-20624933064409623.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-20624933064409623.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+2026-04-04 19:18:18 [error]: ReferenceError: authLimiter is not defined
+    at Object.<anonymous> (/Users/meyinzaji/Codes/reactjs/sanaa/backend/src/middleware/rateLimiter.ts:31:3)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1812:14)
+    at Module._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/source-map-support/source-map-support.js:521:25)
+    at Module.m._compile (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-20624933064409623.js:69:33)
+    at node:internal/modules/cjs/loader:1943:10
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-20624933064409623.js:114:20)
+    at require.extensions.<computed> (/private/var/folders/hb/f9pzv6kn0s3cv_xhy97l05240000gn/T/ts-node-dev-hook-20624933064409623.js:71:20)
+    at Object.nodeDevHook [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node-dev/lib/hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)

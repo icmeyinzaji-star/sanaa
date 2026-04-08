@@ -1,0 +1,20 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const auth_1 = require("../middleware/auth");
+const rateLimiter_1 = require("../middleware/rateLimiter");
+const streamingController_1 = require("../controllers/streamingController");
+const router = (0, express_1.Router)();
+router.get('/continue-listening', rateLimiter_1.apiLimiter, auth_1.optionalAuth, streamingController_1.getContinueListening);
+router.get('/continue-watching', rateLimiter_1.apiLimiter, auth_1.optionalAuth, streamingController_1.getContinueWatching);
+router.get('/listen-history', rateLimiter_1.apiLimiter, auth_1.optionalAuth, streamingController_1.getListenHistory);
+router.get('/watch-history', rateLimiter_1.apiLimiter, auth_1.optionalAuth, streamingController_1.getWatchHistory);
+router.post('/track', rateLimiter_1.apiLimiter, auth_1.authenticate, streamingController_1.trackStream);
+router.post('/listen-history', rateLimiter_1.apiLimiter, auth_1.authenticate, streamingController_1.updateListenHistory);
+router.post('/watch-history', rateLimiter_1.apiLimiter, auth_1.authenticate, streamingController_1.updateWatchHistory);
+router.get('/analytics/:content_type/:content_id', rateLimiter_1.apiLimiter, auth_1.authenticate, streamingController_1.getStreamAnalytics);
+router.get('/stats', rateLimiter_1.apiLimiter, auth_1.authenticate, streamingController_1.getUserStreamingStats);
+router.delete('/listen-history', rateLimiter_1.apiLimiter, auth_1.authenticate, streamingController_1.clearListenHistory);
+router.delete('/watch-history', rateLimiter_1.apiLimiter, auth_1.authenticate, streamingController_1.clearWatchHistory);
+exports.default = router;
+//# sourceMappingURL=streamingRoutes.js.map

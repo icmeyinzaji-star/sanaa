@@ -1,0 +1,20 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const auth_1 = require("../middleware/auth");
+const rateLimiter_1 = require("../middleware/rateLimiter");
+const monetizationController_1 = require("../controllers/monetizationController");
+const router = (0, express_1.Router)();
+router.get('/subscription-plans', rateLimiter_1.apiLimiter, monetizationController_1.getSubscriptionPlans);
+router.post('/payment-callback', rateLimiter_1.apiLimiter, monetizationController_1.processPaymentCallback);
+router.use(auth_1.authenticate);
+router.post('/payments', rateLimiter_1.apiLimiter, monetizationController_1.createMobileMoneyPayment);
+router.get('/payments/:reference', rateLimiter_1.apiLimiter, monetizationController_1.getPaymentByReference);
+router.get('/payments', rateLimiter_1.apiLimiter, monetizationController_1.getUserPaymentHistory);
+router.post('/subscriptions', rateLimiter_1.apiLimiter, monetizationController_1.createSubscription);
+router.get('/subscriptions/active', rateLimiter_1.apiLimiter, monetizationController_1.getUserActiveSubscription);
+router.get('/earnings/:artist_id', rateLimiter_1.apiLimiter, monetizationController_1.calculateArtistEarnings);
+router.get('/earnings/:artist_id/history', rateLimiter_1.apiLimiter, monetizationController_1.getArtistEarningsHistory);
+router.get('/admin/revenue-stats', rateLimiter_1.apiLimiter, monetizationController_1.getPlatformRevenueStats);
+exports.default = router;
+//# sourceMappingURL=monetizationRoutes.js.map

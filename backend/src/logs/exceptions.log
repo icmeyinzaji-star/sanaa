@@ -1,0 +1,24 @@
+2026-04-02 17:13:39 [error]: TSError: ⨯ Unable to compile TypeScript:
+[96mmiddleware/errorHandler.ts[0m:[93m66[0m:[93m3[0m - [91merror[0m[90m TS6133: [0m'next' is declared but its value is never read.
+
+[7m66[0m   next: NextFunction
+[7m  [0m [91m  ~~~~[0m
+[96mmiddleware/errorHandler.ts[0m:[93m83[0m:[93m7[0m - [91merror[0m[90m TS6133: [0m'isOperational' is declared but its value is never read.
+
+[7m83[0m   let isOperational = false;
+[7m  [0m [91m      ~~~~~~~~~~~~~[0m
+[96mmiddleware/errorHandler.ts[0m:[93m131[0m:[93m3[0m - [91merror[0m[90m TS6133: [0m'res' is declared but its value is never read.
+
+[7m131[0m   res: Response,
+[7m   [0m [91m  ~~~[0m
+
+    at createTSError (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node/src/index.ts:859:12)
+    at reportTSError (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node/src/index.ts:863:19)
+    at getOutput (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node/src/index.ts:1077:36)
+    at Object.compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node/src/index.ts:1433:41)
+    at Module.m._compile (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node/src/index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1943:10
+    at Object.require.extensions.<computed> [as .ts] (/Users/meyinzaji/Codes/reactjs/sanaa/backend/node_modules/ts-node/src/index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)

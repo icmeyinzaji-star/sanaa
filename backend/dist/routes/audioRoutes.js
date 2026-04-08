@@ -1,0 +1,27 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const auth_1 = require("../middleware/auth");
+const rateLimiter_1 = require("../middleware/rateLimiter");
+const audioController_1 = require("../controllers/audioController");
+const router = (0, express_1.Router)();
+router.get('/', rateLimiter_1.apiLimiter, audioController_1.getAudioList);
+router.get('/featured', rateLimiter_1.apiLimiter, audioController_1.getFeaturedAudio);
+router.get('/new-releases', rateLimiter_1.apiLimiter, audioController_1.getNewReleases);
+router.get('/trending', rateLimiter_1.apiLimiter, audioController_1.getTrendingAudio);
+router.get('/search', rateLimiter_1.apiLimiter, audioController_1.searchAudio);
+router.get('/category/:categorySlug', rateLimiter_1.apiLimiter, audioController_1.getAudioByCategory);
+router.get('/artist/:artistId', rateLimiter_1.apiLimiter, audioController_1.getAudioByArtist);
+router.get('/slug/:slug', rateLimiter_1.apiLimiter, audioController_1.getAudioBySlug);
+router.get('/:id', rateLimiter_1.apiLimiter, audioController_1.getAudioById);
+router.get('/:id/stream', auth_1.authenticate, audioController_1.streamAudio);
+router.post('/:id/play', audioController_1.trackAudioPlay);
+router.post('/:id/progress', audioController_1.updateListenProgress);
+router.use(auth_1.authenticate);
+router.post('/', rateLimiter_1.apiLimiter, audioController_1.createAudio);
+router.put('/:id', rateLimiter_1.apiLimiter, audioController_1.updateAudio);
+router.delete('/:id', rateLimiter_1.apiLimiter, audioController_1.deleteAudio);
+router.post('/:id/approve', rateLimiter_1.apiLimiter, audioController_1.approveAudio);
+router.post('/:id/reject', rateLimiter_1.apiLimiter, audioController_1.rejectAudio);
+exports.default = router;
+//# sourceMappingURL=audioRoutes.js.map
